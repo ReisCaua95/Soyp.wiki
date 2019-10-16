@@ -9,7 +9,7 @@ Para a construção do site, foi utilizado a plataforma Sublime Text 3 para o tr
 O presente projeto objetiva proporcionar ao agricultor um manejo mais eficiente e um maior controle sobre a área de sua plantação que está sendo afetada, a fim de diminuir o desperdício com métodos de controle, aumentar a produtividade, ampliar o retorno econômico e promover um ecossistema menos afetado. Além de informar o papel da soja na economia, a importância de se identificar as pragas rapidamente e catalogar os insetos, através de um site informativo, que alcance os usuários envolvidos no contexto de uso do aplicativo que será desenvolvido e a todos os consumidores de soja.
 
 ## Equipe
-Os desenvolvedores são alunos do Instituto Federal de São Paulo do Campus de Bragança Paulista, cujos nomes são: Cauã Reis Gonçalves, Mariana de Siqueira Silva e Raiane Esheley Moreno Oliveira.
+Os desenvolvedores são alunos do Instituto Federal de São Paulo do Câmpus de Bragança Paulista, cujos nomes são: Cauã Reis Gonçalves, Mariana de Siqueira Silva e Raiane Esheley Moreno Oliveira.
 
 ## Orientadores
-O projeto é orientado pela Profª. Drª. Cristina Corrêa Oliveira, servidora do IFSP - Campus Bragança Paulista.
+O projeto é orientado pela Profª. Drª. Cristina Corrêa Oliveira, servidora do IFSP - Câmpus Bragança Paulista.
