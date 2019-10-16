@@ -12,4 +12,4 @@ O presente projeto objetiva proporcionar ao agricultor um manejo mais eficiente 
 Os desenvolvedores são alunos do Instituto Federal de São Paulo do Campus de Bragança Paulista, cujos nomes são: Cauã Reis Gonçalves, Mariana de Siqueira Silva e Raiane Esheley Moreno Oliveira.
 
 ## Orientadores
-O projeto é orientado pela Profª. Drª. Cristina Corrêa Oliveira
+O projeto é orientado pela Profª. Drª. Cristina Corrêa Oliveira, servidora do IFSP - Campus Bragança Paulista.
